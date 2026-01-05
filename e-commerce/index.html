@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title> shopHub-Ecommerce store</title>
+</head>
+<body>
+    <!--Header Navigation-->
+    <header>
+        <nav>
+            <div class="logo"> 🛍️Kwesi's shopHub</div>
+            <div class="cart-icon" onclick="toggleCart()">
+                🛒
+            <span class="cart-icon"id="cartCount">0</span>
+            </div>
+        </nav>
+    </header>
+    <!--Main Products Section-->
+    <div class="container">
+    <h1>Featured Products</h1>
+    <div class="products-grid" id="productsGrid">
+        <!--Products will dynamically inserted here by javascript-->
+      </div>
+    </div>
+    <!--overlay for cart-->
+    <div class="overlay" id="overlay" onclick="toggleCart()"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>shopping cart</h2>
+            <span class="close-cart" onclick="toggleCart()">x</span>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart"> Your cart is empty</div>
+        </div>
+        <div class="cart-footer">
+          <div class="cart-total">
+            <span id="cartTotal">$0.00</span>
+          </div>
+          <button class="checkout-btn" onclick="checkout()">checkout</button>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
